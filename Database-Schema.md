@@ -1,4 +1,4 @@
-![asdf](https://i.imgur.com/FH2KcVZ.png)
+![asdf](https://i.imgur.com/fFuJujp.png)
 
 | Column        | Data Type | Details       |
 |---------------|-----------|---------------|
