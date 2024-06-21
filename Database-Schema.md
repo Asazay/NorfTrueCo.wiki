@@ -1,6 +1,6 @@
 ![asdf](https://i.imgur.com/fFuJujp.png)
 
-#Users
+# Users
 
 | Column        | Data Type | Details       |
 |---------------|-----------|---------------|
@@ -9,7 +9,7 @@
 | username      | string   | not null unique|
 | hashedPassword| string   | not null|
 
-#User Information
+# User Information
 
 | Column        | Data Type | Details       |
 |---------------|-----------|---------------|
