@@ -1,8 +1,8 @@
 ## User Information
 * A user can view all of their information
-  * `GET api/users/<int: userId>/information
+  * `GET api/users/<int: userId>/information`
 * A user can edit their information
-  * `PUT api/users/<int: userId>/information
+  * `PUT api/users/<int: userId>/information`
 
 ## Items
 * A user may view all available items
