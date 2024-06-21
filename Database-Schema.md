@@ -1,4 +1,4 @@
-![asdf](https://i.imgur.com/sgiRsAK.png)
+![asdf](https://i.imgur.com/Fpyhbzs.png)
 
 # Users
 
@@ -45,13 +45,14 @@
 
 | Column        | Data Type | Details       |
 |---------------|-----------|---------------|
-| user_id       | integer   | not null      |
+| user_id       | integer   |               |
 | order_number  | integer   | pk, not null  |
 | customer_fname| string    | not null      |
 | customer_lname| string    | not null      |
 | customer_email| double    | not null      |
 | customer_phone| integer   |               |
 | registered    | bool      | not null      |
+| status        | string    | not null      |
 
 # Favorites
 
@@ -71,5 +72,4 @@
 | comment       | string    | not null      |
 | image         | string    |               |
 | stars         | integer   | not null      |
-| registered    | bool      | not null      |
 
