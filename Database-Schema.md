@@ -1,4 +1,4 @@
-![asdf](https://i.imgur.com/fFuJujp.png)
+![asdf](https://i.imgur.com/sgiRsAK.png)
 
 # Users
 
@@ -17,9 +17,7 @@
 | user_id        | integer  | fk, not null|
 | first_name    | string    | not null    |
 | last_name     | string    | not null    |
-| email         | string   | not null unique|
 | phone         | integer   | 
-| username      | string  | fk, not null|
 | address       | string    |             |
 | city          | string    |             |
 | state         | string    |             |
