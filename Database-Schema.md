@@ -1,4 +1,4 @@
-![asdf](https://i.imgur.com/Fpyhbzs.png)
+![asdf](https://i.imgur.com/IuITQz3.png)
 
 # Users
 
@@ -34,11 +34,6 @@
 | price         | double    | not null      |
 | category      | string    | not null      |
 | gender        | string    | not null      |
-
-# Stock
-| Column        | Data Type | Details       |
-|---------------|-----------|---------------|
-| item_id       | integer   | not null      |
 | quantity      | integer   | not null      |
 
 # Orders
@@ -47,10 +42,7 @@
 |---------------|-----------|---------------|
 | user_id       | integer   |               |
 | order_number  | integer   | pk, not null  |
-| customer_fname| string    | not null      |
-| customer_lname| string    | not null      |
-| customer_email| double    | not null      |
-| customer_phone| integer   |               |
+| user_info     | integer   |               |
 | registered    | bool      | not null      |
 | status        | string    | not null      |
 
