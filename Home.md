@@ -1,5 +1,8 @@
 Welcome to the NorfTrueCo wiki!
 
+## [Wireframe](https://github.com/Asazay/NorfTrueCo/wiki/wireframe)
+A wireframe of the Norf True Co. website
+
 ##  [API Routes](https://github.com/Asazay/NorfTrueCo/wiki/API-Routes)
 API routes that return JSON, enabling the frontend to access the database via the backend
 
