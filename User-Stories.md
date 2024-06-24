@@ -1,12 +1,12 @@
 # User Stories
 ## Sign up
-* As a unregistered user visiting the website I want the option to sign up for a account through a form.
+* As a unregistered user visiting the website I want the option to sign up for a account through a form. Will be able to sign up via a modal after pressing the signup button
 		
 * On the form I want to enter my email/username and password to create the account.
 		
-* On completion of the form I want to automatically be logged in so that I can begin using the website as a registered user.
+* On completion of the form I want to automatically be logged in so that I can begin using the website as a registered user and have the modal automatically close.
 		
-* If anything is wrong with the information provided I want to be notified of the issue(s) without resetting the form so that I can correct them.
+* If anything is wrong with the information provided I want to be notified of the issue(s) without resetting the form or closing the modal so that I can correct them.
 		
 ## Log in
 * As a registered user I want to be able to log in using a form.
