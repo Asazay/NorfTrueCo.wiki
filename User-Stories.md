@@ -48,4 +48,4 @@
 * As a logged in user I would like to add items to a shopping cart for checkout when ready and have the cart automatically save so in the case I cannot place my order at that time, I will be able to return late and finish with my cart or order.
 		
 ## Reviews
-* As a user I would like the option to add, update, or delete a review under a item.
+* As a user I would like the option to add, update, or delete a review under a item using a form to create and a modal to update/delete.
