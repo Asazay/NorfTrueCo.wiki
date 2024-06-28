@@ -1,4 +1,4 @@
-![asdf](https://i.imgur.com/IuITQz3.png)
+![asdf](https://i.imgur.com/js9gN6T.png)
 
 # Users
 
@@ -45,6 +45,14 @@
 | user_info     | integer   |               |
 | registered    | bool      | not null      |
 | status        | string    | not null      |
+
+# Order_Items
+
+| Column        | Data Type | Details       |
+|---------------|-----------|---------------|
+| order_number  | integer   | pk, not null  |
+| item_id       | integer   | not null      |
+| item_quantity | integer   | not null      |
 
 # Favorites
 
