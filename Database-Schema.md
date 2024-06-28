@@ -9,7 +9,7 @@
 | username      | string   | not null unique|
 | hashedPassword| string   | not null|
 
-# User Information
+# User Informations
 
 | Column        | Data Type | Details       |
 |---------------|-----------|---------------|
