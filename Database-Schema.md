@@ -54,7 +54,7 @@
 | item_id       | integer   | not null      |
 | item_quantity | integer   | not null      |
 
-# Favorites
+# Wishlists
 
 | Column        | Data Type | Details       |
 |---------------|-----------|---------------|
