@@ -29,16 +29,16 @@
 * A user may see all reviews on a item
   * `GET api/reviews/<int: itemId>`
 * A user may create a review on a item
-  * `POST api/reviews/<int: itemId>`
+  * `POST api/reviews/`
 * A user may edit their review on a item
-  * `PUT api/reviews/<int: itemId>/<int: reviewId>`
+  * `PUT api/reviews/<int: reviewId>`
 * A user may delete their review on a item
-  * `DELETE api/reviews/<int: itemId>/<int: reviewId>`
+  * `DELETE api/reviews/<int: reviewId>`
 
-## Favorites
+## Wishlists
 * A user can view all their favorited items
-  * `GET api/favorites/<int: userId>`
+  * `GET api/wishlists/<int: userId>`
 * A user can add a favorite item
-  * `POST api/favorites/<int: userId>/<int itemId>`
+  * `POST api/favorites/`
 * A user can remove a favorited item
-  * `DELETE api/favorites/<int: userId>/<int: itemId>`
+  * `DELETE api/favorites/<int: itemId>`
