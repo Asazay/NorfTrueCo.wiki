@@ -34,11 +34,3 @@
   * `PUT api/reviews/<int: itemId>/<int: reviewId>`
 * A user may delete their review on a item
   * `DELETE api/reviews/<int: itemId>/<int: reviewId>`
-
-## Wishlists
-* A user can view all their favorited items
-  * `GET api/wishlists/<int: userId>`
-* A user can add a favorite item
-  * `POST api/favorites/`
-* A user can remove a favorited item
-  * `DELETE api/favorites/<int: itemId>`
