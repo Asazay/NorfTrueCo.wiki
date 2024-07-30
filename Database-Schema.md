@@ -9,19 +9,24 @@
 | username      | string   | not null unique|
 | hashedPassword| string   | not null|
 
-# User Informations
+# Order Informations
 
 | Column        | Data Type | Details       |
 |---------------|-----------|---------------|
 | id            | integer   | pk, not null  |
-| user_id        | integer  | fk, not null|
+| order_number  | integer  | fk, not null|
 | first_name    | string    | not null    |
 | last_name     | string    | not null    |
-| phone         | integer   | 
-| address       | string    |             |
-| city          | string    |             |
-| state         | string    |             |
-| zip_code      | integer   |             |
+| email         | string    | not null    |
+| bill_address  | string    | not null    |
+| bill_city     | string    | not null    |
+| bill state    | string    | not null    |
+| bill_zip_code | string    | not null    |
+| ship_address  | string    | not null    |
+| ship_city     | string    | not null    |
+| ship state    | string    | not null    |
+| ship_zip_code | string    | not null    |
+| card_number   | string    | not null    |
 
 # Items
 
