@@ -1,4 +1,4 @@
-![asdf](https://i.imgur.com/WxNADim.png)
+![asdf](https://i.imgur.com/tjfDOlK.png)
 
 # Users
 
@@ -6,6 +6,8 @@
 |---------------|-----------|---------------|
 | id            | integer   | pk, not null  |
 | email         | string   | not null unique|
+| first_name    | string   | not null       |
+| last_name     | string   | not null       |
 | username      | string   | not null unique|
 | hashedPassword| string   | not null|
 
